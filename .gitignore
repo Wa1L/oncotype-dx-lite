@@ -1,0 +1,13 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Streamlit config
+.streamlit/
+
+# Raw data files (do not upload)
+data_clinical_patient.txt
+data_clinical_sample.txt
+data_mrna_seq_v2_rsem_zscores_ref_diploid_samples.txt
